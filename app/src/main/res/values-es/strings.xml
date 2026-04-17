@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">BottomNav2</string>
+
+    <string name="home_title">Pantalla principal</string>
+    <string name="favorites_title">Favoritos</string>
+    <string name="email_title">Correo</string>
+    <string name="profile_title">Perfil</string>
+    <string name="ubication_title">Ubicación</string>
+
+    <string name="home_intro">Una aplicación Compose de cinco pantallas con navegación inferior y un FAB de varias acciones.</string>
+    <string name="favorites_intro">Guarda tus elementos favoritos y revisa los destacados en un diseño colorido.</string>
+    <string name="email_intro">Organiza los mensajes, mantente enfocado y accede a acciones rápidas cuando lo necesites.</string>
+    <string name="profile_intro">Un panel personal sencillo diseñado con tarjetas, texto e íconos.</string>
+    <string name="ubication_intro">Esta pantalla oculta el menú inferior y mantiene un diseño dedicado para la ubicación.</string>
+
+    <string name="quick_actions_title">Acciones rápidas</string>
+    <string name="quick_action_favorites">Abrir favoritos</string>
+    <string name="quick_action_language">Configuración de idioma</string>
+    <string name="quick_action_share">Compartir app</string>
+
+    <string name="section_highlights">Destacados</string>
+    <string name="section_details">Detalles</string>
+    <string name="section_contact">Contacto</string>
+    <string name="section_location">Información de ubicación</string>
+
+    <string name="fab_menu_open">Abrir acciones</string>
+    <string name="fab_menu_close">Cerrar acciones</string>
+    <string name="fab_change_language">Cambiar idioma</string>
+    <string name="fab_share">Compartir</string>
+    <string name="share_chooser_title">Compartir BottomNav2</string>
+    <string name="share_text">Mira %1$s, una app Android de cinco pantallas con navegación inferior.</string>
+    <string name="language_settings_unavailable">La configuración de idioma no está disponible en este dispositivo.</string>
+    <string name="back_home">Volver al inicio</string>
+
+    <string name="home_fact_one">Cinco destinos en la navegación inferior</string>
+    <string name="home_fact_two">Un menú oculto en Ubicación</string>
+    <string name="home_fact_three">Acciones FAB para compartir e idioma</string>
+
+    <string name="favorites_fact_one">Usa tarjetas para organizar contenido</string>
+    <string name="favorites_fact_two">Cada pantalla usa un fondo diferente</string>
+    <string name="favorites_fact_three">La interfaz está construida con Material 3</string>
+
+    <string name="email_fact_one">Las tarjetas y columnas mantienen la lectura clara</string>
+    <string name="email_fact_two">Los intents abren funciones del sistema y compartir</string>
+    <string name="email_fact_three">Todas las etiquetas viven en strings.xml</string>
+
+    <string name="profile_fact_one">Los datos del perfil pueden cambiarse por los tuyos</string>
+    <string name="profile_fact_two">La actividad aloja toda la navegación en Compose</string>
+    <string name="profile_fact_three">Los íconos vienen del paquete de Material</string>
+
+    <string name="ubication_fact_one">La barra inferior se oculta aquí a propósito</string>
+    <string name="ubication_fact_two">Un botón regresa a la navegación principal</string>
+    <string name="ubication_fact_three">Esto cumple exactamente con el requisito de la práctica</string>
+</resources>
